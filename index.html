@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVA TIMER SYSTEM</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Teko:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/dseg@0.46.0/css/dseg.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="screen-wrapper">
+        <!-- 1. Background Gradient -->
+        <div class="bg-gradient"></div>
+
+        <!-- 2. Grid Pattern -->
+        <div class="grid-bg"></div>
+
+        <!-- 3. Header & Footer (Moved OUTSIDE the frame) -->
+        <!-- Right Panel acts as Header on Mobile -->
+        <div class="right-panel">
+            <div class="panel-box internal">
+                <div class="box-header">
+                    <span class="en-large">ANGEL CLOCK</span>
+                </div>
+                <div class="hazard-stripe"></div>
+            </div>
+
+            <div class="panel-box system">
+                <span class="en-large">SYSTEM STATUS: 597</span>
+            </div>
+        </div>
+
+        <!-- Bottom Panel (Footer) -->
+        <div class="frame-deco bottom-panel">
+            <div class="status-group">
+                <div class="status-label">TIME</div>
+                <div class="status-label">READY</div>
+                <div class="status-label">URGENT</div>
+                <div class="status-label">COMPLETE</div>
+                <!-- Lights -->
+                <div class="status-lights">
+                    <div class="light time"></div>
+                    <div class="light ready"></div>
+                    <div class="light urgent"></div>
+                    <div class="light complete"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. Main Frame Content -->
+        <div class="glow-anchor">
+            <div class="mech-frame">
+
+                <!-- Container -->
+                <div class="container">
+
+                    <!-- Mode Indicator -->
+                    <div class="mode-indicator">
+                        <span id="mode-text">CURRENT TIME</span>
+                    </div>
+
+                    <!-- Main Timer Display -->
+                    <div class="main-timer">
+                        <!-- Background -->
+                        <div class="timer-bg">
+                            <span class="timer-upper">88:88</span><span class="timer-lower">:88<span
+                                    class="ms">:88</span></span>
+                        </div>
+                        <!-- Foreground -->
+                        <div id="main-display" class="timer-fg">00:00:00<span class="ms">:00</span></div>
+                    </div>
+
+                    <!-- Secondary Small Clock -->
+                    <div id="sub-clock" class="sub-clock">
+                        CURRENT: <span>00:00:00</span>
+                    </div>
+
+                    <!-- Timer Controls -->
+                    <div class="timer-controls">
+                        <div class="control-label">SET TIMER (MIN)</div>
+                        <div class="input-group">
+                            <input type="number" id="timer-input" value="1" min="1" max="999">
+                            <div class="btn-group">
+                                <button id="btn-start">START</button>
+                                <button id="btn-reset">RESET</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
